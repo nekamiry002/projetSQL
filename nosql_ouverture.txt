@@ -1,0 +1,38 @@
+CHOIX DE LA BASE NoSQL : MONGODB
+
+Historiques et logs
+Collection MongoDB : `action_logs`
+{
+  "_id": ObjectId("5f8d0a4f..."),
+  "timestamp": ISODate("2024-03-27T08:30:00Z"),
+  "user_id": 42,
+  "role": "gestionnaire",
+  "action": "UPDATE_NOTE",
+  "details": {
+    "student_id": 1,
+    "module_id": 2,
+    "old_note": 12,
+    "new_note": 14
+  },
+  "ip_address": "192.168.1.50"
+}
+
+Evaluations et commentaires
+Collection MongoDB : `evaluations_qualitatives`
+{
+  "_id": ObjectId("5f8d0a5f..."),
+  "module_id": 3,
+  "formation_id": 1,
+  "student_id": 2,
+  "date_submitted": ISODate("2024-03-20T10:15:00Z"),
+  "feedback_text": "Très bon module, mais rythme un peu rapide.",
+  "dynamic_criteria": {
+    "clarté_du_support": 4,
+    "disponibilité_intervenant": 5,
+    "pertinence_exercices": 3
+  },
+  "tags": ["rythme", "support"]
+}
+
+Le système d'information parfait utiliserait le SQL pour les données robustes (paiements, listes officielles d'étudiants, calcul des notes) 
+et le NoSQL en complémentaire pour gérer l'historique, les logs de trafic et tout ce qui est texte libre ou formulaire modifiable.
